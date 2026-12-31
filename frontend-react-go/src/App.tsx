@@ -11,9 +11,9 @@ const App: FC = () => {
 
   return (
     <div>
-      <nav className="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <nav className="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
         <div className="container">
-          <Link to="/" className="navbar-brand">HOME</Link>
+          <Link to="/" className="navbar-brand fw-bold">HOME</Link>
           <button
             className="navbar-toggler"
             type="button"
@@ -28,14 +28,14 @@ const App: FC = () => {
           <div className="collapse navbar-collapse" id="navbarSupportedContent">
             <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
               <li className="nav-item">
-                <a href="https://github.com/KeymalW" target="_blank" className="nav-link active" aria-current="page">KeymalW</a>
+                <a href="https://github.com/KeymalW" target="_blank" className="nav-link active fw-bold" aria-current="page">KeymalW</a>
               </li>
             </ul>
           </div>
         </div>
       </nav>
 
-      <div className="container mt-5">
+      <div className="container-fluid p-0">
         <AppRoutes />
       </div>
     </div>

@@ -13,12 +13,12 @@ const SidebarMenu: FC = () => {
     const logout = useLogout();
 
     return (
-        <div className="card border-0 rounded-4 shadow-sm">
-            <div className="card-header">
+        <div className="card border-0 rounded-0 shadow-sm bg-white h-100" style={{ minHeight: 'calc(100vh - 56px)' }}>
+            <div className="card-header bg-white fw-bold rounded-0 px-3">
                 MAIN MENU
             </div>
-            <div className="card-body">
-                <div className="list-group">
+            <div className="card-body p-0">
+                <div className="list-group list-group-flush rounded-0">
                     <Link to="/admin/dashboard" className="list-group-item list-group-item-action">Dashboard</Link>
 
                     <Link to="/admin/users" className="list-group-item list-group-item-action">Users</Link>

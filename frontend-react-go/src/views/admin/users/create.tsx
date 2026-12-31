@@ -57,14 +57,14 @@ const UserCreate: FC = () => {
     }
 
     return (
-        <div className="container mt-5 mb-5">
-            <div className="row">
-                <div className="col-md-3">
+        <div className="container fluid p-0">
+            <div className="row g-0" style={{ minHeight: "calc(100vh - 56px"}}>
+                <div className="col-md-3 col-lg-2 px-0">
                     <SidebarMenu />
                 </div>
-                <div className="col-md-9">
+                <div className="col-md-9 col-lg-10 p-4 ps-md-5">
                     <div className="card border-0 rounded-4 shadow-sm">
-                        <div className="card-header">
+                        <div className="card-header bg-white fw-bold">
                             ADD USER
                         </div>
                         <div className="card-body">
